@@ -1,6 +1,6 @@
 import axios from 'axios'
 
-const BASE = '/owid/grapher'
+const BASE = (import.meta.env.VITE_API_BASE_URL || '/owid/grapher').replace(/\/$/, '')
 
 async function requestCsv(path, params = {}) {
   const response = await axios.get(`${BASE}${path}`, {
