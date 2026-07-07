@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "buildCommand": "if [ -d frontend ]; then cd frontend && npm install && npm run build; else npm install && npm run build; fi",
+  "buildCommand": "if [ -f package.json ] && [ -d src ]; then npm install && npm run build; else cd frontend && npm install && npm run build && mkdir -p ../dist && cp -R dist/. ../dist/; fi",
   "outputDirectory": "dist",
   "rewrites": [
     {
