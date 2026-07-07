@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/owid/(.*)",
+      "destination": "https://ourworldindata.org/$1"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
